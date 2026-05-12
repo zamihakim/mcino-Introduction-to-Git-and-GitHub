@@ -14,3 +14,6 @@ Output
 ```
 
 _© 2022 XYZ, Inc._
+Perbaikan typo pada kalkulator bunga sederhana
+Perbaikan typo pada kalkulator bunga sederhana
+Update tambahan
